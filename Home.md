@@ -1,3 +1,3 @@
-# Android MG Bootstrap Documentation
+# Documentation
 
 ## MG Anim
