@@ -74,9 +74,8 @@ websocket.onError().subscribe(error -> { });
 
 ```java
 
-// Heartbeat allows you to keep web 
-// web socket alive, first parameter
-// is the interval, second is message.
+// Heartbeat allows you to keep web web socket alive, 
+// first parameter is the interval, second is message.
 websocket.heartBeat(10000, "ping");
 
 ```
