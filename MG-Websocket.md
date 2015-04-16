@@ -18,6 +18,8 @@ websocket.getConfig().setReconnectDelay(1000);
 
 #### Usage
 
+*Connecting and disconnecting:*
+
 ```java
 ///
 /// Connecting and disconnecting:
