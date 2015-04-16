@@ -28,13 +28,9 @@ websocket.connect();
 websocket.disconnect();
 ```
 
-##### Sending messages to the socket:
+*Sending messages to the socket:*
 
 ```java
-///
-/// Sending messages to the socket:
-///
-
 // You can send a complex object to be serialized.
 websocket.message(new ComplexObject());
 
