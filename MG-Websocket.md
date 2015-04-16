@@ -30,6 +30,8 @@ websocket.connect();
 websocket.disconnect();
 ```
 
+##### Sending messages to the socket:
+
 ```java
 ///
 /// Sending messages to the socket:
