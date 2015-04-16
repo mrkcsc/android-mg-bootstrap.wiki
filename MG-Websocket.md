@@ -21,6 +21,7 @@ websocket.getConfig().setReconnectDelay(1000);
 *Connecting and disconnecting:*
 
 ```java
+
 // Open socket.
 websocket.connect();
 
@@ -31,6 +32,7 @@ websocket.disconnect();
 *Sending messages to the socket:*
 
 ```java
+
 // You can send a complex object to be serialized.
 websocket.message(new ComplexObject());
 
@@ -38,10 +40,9 @@ websocket.message(new ComplexObject());
 websocket.message("test");
 ```
 
+*Getting Web Socket state:*
+
 ```java
-///
-/// Getting Web Socket state:
-///
 
 // Fetch the state.
 MGWebsocketState state = websocket.getState();
