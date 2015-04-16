@@ -8,26 +8,24 @@ websocket =  MGWebsocket.create();
 // Provide it a url - required.
 websocket.getConfig().setUrl("ws://10.0.1.11:3001");
 
-// Should auto reconnect - optional.
-websocket.getConfig().setReconnect(true);
-
 // Should messages buffer - optional.
 websocket.getConfig().setBuffered(true);
 
-// Time to reconnect - optional.
+// Time to reconnect, default is ten seconds and
+// a null can be provided to disable reconnect.
 websocket.getConfig().setReconnectDelay(1000);
 ```
 
 #### Usage
 
-- Connecting and disconnecting: 
-
 ```java
+/* - Connecting and disconnecting: */
+
 // Open socket.
 websocket.connect();
 
 // Close socket.
-websocket.close();
+websocket.disconnect();
 ```
 
 - Sending messages to the socket:
