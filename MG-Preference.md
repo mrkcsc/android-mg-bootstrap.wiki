@@ -35,7 +35,7 @@ MGPreference<MGRestClientErrorModel> prefComplex =
     MGPreference.create("OBJECT_PREFERENCE");
 ```
 
-- Once you variable is `declared`, get and/or set its value as needed.  Get will return null if no value has been previously set.
+*Once you variable is `declared`, get and/or set its value as needed.  Get will return null if no value has been previously set.*
 
 ```java
 
@@ -54,25 +54,27 @@ preference0.clear();
 
 ```java
 // Create like a normal preference object.
-MGPreferenceRx<TestObject> test = _Data.create("TestObject");
+MGPreferenceRx<Object> test = _Data.create("Object");
 
-// Optional caching overload.
-MGPreferenceRx<TestObject> test = _Data.create("TestObject", false);
+// Optionally provide a default value, otherwise default is null.
+MGPreferenceRx<Object> test = _Data.create("Object", new Object());
 
+// Final overload specifies if this preference should be cached to disk.
+MGPreferenceRx<Object> test = _Data.create("Object", new Object(), false);
+```
+
+*Usage of `MGPreferenceRx` as follows:*
+
+```java
 // Subscribe to updates.
-test.get().subscribe(object -> {
-    
-});
+test.get().subscribe(object -> { });
 
-// If false, don't emit nulls.
+// Subscribe overload to not emit null values.
 test.get(false).subscribe(object -> {});
 
-// Blocking.
-TestObject t0 = test.getBlocking();
-
-// Blocking with default value.
-TestObject t1 =  test.getBlocking(new TestObject());
+// Fetch the latest value synchronously.
+Object object = test.getBlocking();
 
 // Set value.
-test.set(new TestObject());
+test.set(new Object());
 ```
