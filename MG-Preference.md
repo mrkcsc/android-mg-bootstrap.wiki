@@ -1,6 +1,6 @@
 #### Configuration
 
-*Initialize the preferences utility in your [ss](APpl) class:*
+*Initialize the preferences utility in your [Application](http://developer.android.com/reference/android/app/Application.html) class:*
 
 ```java
 
