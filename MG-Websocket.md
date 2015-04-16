@@ -54,13 +54,29 @@ public enum MGWebsocketState {
 }
 ```
 
-- Listening for websocket events (also available - getOnOpen, getOnClose and getOnError):
+*Listening for events: *
 
 ```java
+
 // Listen for messages.
-websocket.getOnMessage()
-        .subscribe(message -> {
-        
-            MGLog.e("Message: " + message.getMessageJson());
-        });
+websocket.onMessage().subscribe(message -> { });
+
+// Listen for open event.
+websocket.onOpened().subscribe(opened -> { });
+
+// Listen for close event.
+websocket.onClosed().subscribe(closed -> { });
+
+// Listen for error event.
+websocket.onError().subscribe(error -> { });
+```
+*Configuring the heartbeat:*
+
+```java
+
+// Heartbeat allows you to keep web 
+// web socket alive, first parameter
+// is the interval, second is message.
+websocket.heartBeat(10000, "ping");
+
 ```
