@@ -78,3 +78,11 @@ Object object = test.getBlocking();
 // Set value.
 test.set(new Object());
 ```
+
+#### Intended Usage
+
+*Todo:*
+
+### Examples
+
+*Todo:*
