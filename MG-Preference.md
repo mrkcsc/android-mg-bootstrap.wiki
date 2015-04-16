@@ -23,29 +23,34 @@ class App extends Application {
 
 ```java
 // You can back primitive class wrappers.
-MGPreference<Integer> preference0 = MGPreference.create("INTEGER_PREFERENCE");
+MGPreference<Integer> prefSimple = 
+    MGPreference.create("INTEGER_PREFERENCE");
 
 // You can back classes that use generics.
-MGPreference<Map<String, List<String>>> preference1 = MGPreference.create("MAP_PREFERENCE");
+MGPreference<Map<String, List<String>>> prefMap = 
+    MGPreference.create("MAP_PREFERENCE");
 
 // You can back complex objects.
-MGPreference<MGRestClientErrorModel> preference2 = MGPreference.create("OBJECT_PREFERENCE");
+MGPreference<MGRestClientErrorModel> prefComplex = 
+    MGPreference.create("OBJECT_PREFERENCE");
 ```
 
-- Once you variable is delcared, get and/or set its value as needed.  Get will return null if no value has been previously set.
+- Once you variable is `declared`, get and/or set its value as needed.  Get will return null if no value has been previously set.
 
 ```java
-// Fetch with get.
-int value = preference0.get();
 
-// Set with set.
-preference0.set(100);
+// Get
+int value = prefSimple.get();
 
-// Clear value.
+// Set
+prefSimple.set(100);
+
+// Clear
 preference0.clear();
+
 ```
 
-- Create an RxJava enabled version of a preference as follows:
+*Create an [RxJava](https://github.com/ReactiveX/RxJava) enabled version of a preference as follows:*
 
 ```java
 // Create like a normal preference object.
