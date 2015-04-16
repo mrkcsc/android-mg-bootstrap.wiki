@@ -54,13 +54,13 @@ preference0.clear();
 
 ```java
 // Create like a normal preference object.
-MGPreferenceRx<Object> test = _Data.create("Object");
+MGPreferenceRx<Object> test = MGPreferenceRx.create("Object");
 
 // Optionally provide a default value, otherwise default is null.
-MGPreferenceRx<Object> test = _Data.create("Object", new Object());
+MGPreferenceRx<Object> test = MGPreferenceRx.create("Object", new Object());
 
 // Final overload specifies if this preference should be cached to disk.
-MGPreferenceRx<Object> test = _Data.create("Object", new Object(), false);
+MGPreferenceRx<Object> test = MGPreferenceRx.create("Object", new Object(), false);
 ```
 
 *Usage of `MGPreferenceRx` as follows:*
