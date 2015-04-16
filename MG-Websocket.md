@@ -54,7 +54,7 @@ public enum MGWebsocketState {
 }
 ```
 
-*Listening for events: *
+*Listening for events:*
 
 ```java
 
