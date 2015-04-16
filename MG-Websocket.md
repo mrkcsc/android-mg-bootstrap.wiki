@@ -21,10 +21,6 @@ websocket.getConfig().setReconnectDelay(1000);
 *Connecting and disconnecting:*
 
 ```java
-///
-/// Connecting and disconnecting:
-///
-
 // Open socket.
 websocket.connect();
 
