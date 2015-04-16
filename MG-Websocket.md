@@ -30,25 +30,30 @@ websocket.connect();
 websocket.disconnect();
 ```
 
-- Sending messages to the socket:
-
 ```java
+///
+/// Sending messages to the socket:
+///
+
 // You can send a complex object to be serialized.
-websocket.message(testComplexObject);
+websocket.message(new ComplexObject());
 
 // Or just a string.
 websocket.message("test");
 ```
 
-- Getting websocket state:
-
 ```java
+///
+/// Getting Web Socket state:
+///
+
 // Fetch the state.
-MGWebsocket.STATE state = websocket.getState();
+MGWebsocketState state = websocket.getState();
 
 // Supported states.
-public enum STATE {
-        NOT_YET_CONNECTED, CONNECTING, OPEN, CLOSING, CLOSED
+public enum MGWebsocketState {
+
+    NOT_YET_CONNECTED, CONNECTING, OPEN, CLOSING, CLOSED
 }
 ```
 
