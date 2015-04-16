@@ -1,8 +1,9 @@
 #### Configuration
 
-- Initialize the preferences utility in your application class.
+*Initialize the preferences utility in your [ss](APpl) class:*
 
 ```java
+
 class App extends Application {
     public void onCreate() {
         super.onCreate();
