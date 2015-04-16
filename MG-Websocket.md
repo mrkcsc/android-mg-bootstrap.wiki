@@ -1,5 +1,7 @@
 #### Configuration
 
+*Setting up the socket:*
+
 ```java
 
 // Initialize a web socket.
