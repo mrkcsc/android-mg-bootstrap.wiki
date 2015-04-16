@@ -8,4 +8,4 @@ Stub
 
 #### [MG Websocket](MG-Websocket)
 
-A wrapper library on top of an android websocket client library `http://java-websocket.org/(Test)` that layers in RxJava observables for events and supports more fined tuned configuration options.
+A wrapper library on top of an android websocket client library `[http://java-websocket.org/](http://java-websocket.org)` that layers in RxJava observables for events and supports more fined tuned configuration options.
