@@ -17,7 +17,9 @@ class App extends Application {
 
 #### Usage
 
-- Create an MGPreference object typed to an object of your choosing - provide a unique string identifier for lookups. Note:  You can make the variable final or/or static if you choose because the lookup is done by key.
+*Create an `MGPreference` object typed to an object of your choosing - provide a unique `String` identifier for look-ups.*
+
+*Note:  You can make the variable `final` and `static` if you choose because the look-up is done by key.*
 
 ```java
 // You can back primitive class wrappers.
