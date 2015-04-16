@@ -23,13 +23,13 @@ class App extends Application {
 
 ```java
 // You can back primitive class wrappers.
-MGPreference<Integer> pref = MGPreference.create("INTEGER_PREFERENCE");
+MGPreference<Integer> pref = MGPreference.create("KEY");
 
 // You can back classes that use generics.
-MGPreference<Map<String, List<String>>> pref = MGPreference.create("MAP_PREFERENCE");
+MGPreference<Map<String, List<String>>> pref = MGPreference.create("KEY");
 
 // You can back complex objects.
-MGPreference<MGRestClientErrorModel> pref = MGPreference.create("OBJECT_PREFERENCE");
+MGPreference<MGRestClientErrorModel> pref = MGPreference.create("KEY");
 ```
 
 *Once you variable is `declared`, get and/or set its value as needed.  Get will return null if no value has been previously set.*
