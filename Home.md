@@ -4,15 +4,15 @@ A lightweight set of animation utility classes to perform commonly needed androi
 
 #### [MG Backgrounded](MG-Backgrounded)
 
-Stub
+A simple utility class that allows you to track when your android application has entered the background (this is not yet supported officially).  Exposes a back grounded `RxJava` stream and a blocking call.
 
 #### [MG Delay](MG-Delay)
 
-Stub
+A very trivial wrapper over `RxJava` to quickly express a delayed callback or interval (similar to setTimeout or setInterval in `Javascript`
 
 #### [MG Keyboard](MG-Keyboard)
 
-Stub
+A utility class that exposes useful keyboard information to the Application.  Allows you to open and close the keyboard programmatically, measure its height, and also enable view resizing in full screen `Activity`s.  In addition comes bundled with a map of common keyboard heights mapped to their identifier.
 
 #### [MG Lifecycle](MG-Lifecycle)
 
