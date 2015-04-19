@@ -1,6 +1,6 @@
 #### [MG Anim](MG-Anim)
 
-A lightweight set of animation utility classes to perform commonly needed android animations (for views, not activities or fragments).
+A lightweight set of animation utility classes to perform commonly needed android animations (for `Views`, not `Activities` or `Fragments`).
 
 #### [MG Backgrounded](MG-Backgrounded)
 
@@ -8,19 +8,19 @@ A simple utility class that allows you to track when your android application ha
 
 #### [MG Delay](MG-Delay)
 
-A very trivial wrapper over `RxJava` to quickly express a delayed callback or interval (similar to setTimeout or setInterval in `Javascript`
+A very trivial wrapper over `RxJava` to quickly express a delayed callback or interval (similar to `setTimeout` or `setInterval` in `Javascript`
 
 #### [MG Keyboard](MG-Keyboard)
 
-A utility class that exposes useful keyboard information to the Application.  Allows you to open and close the keyboard programmatically, measure its height, and also enable view resizing in full screen `Activity`s.  In addition comes bundled with a map of common keyboard heights mapped to their identifier.
+A utility class that exposes useful keyboard information to the Application.  Allows you to open and close the keyboard programmatically, measure its height, and also enable view resizing in full screen `Activitys`.  In addition comes bundled with a map of common keyboard heights mapped to their identifier.
 
 #### [MG Lifecycle](MG-Lifecycle)
 
-Stub
+A subclass over `Activities` and `Fragments` that handles common boilerplate operations and exposes additional convenience methods.
 
 #### [MG Log](MG-Log)
 
-Stub
+A configurable logging utility.
 
 #### [MG Preference](MG-Preference)
 
@@ -30,7 +30,7 @@ An RXJava utility class `MGPreferenceRx` is also presented that allows you to re
 
 #### [MG Rest](MG-Rest)
 
-Stub
+A wrapper utility over the powerful [Retrofit](http://square.github.io/retrofit/) library that eliminates common boilerplate when setting up a `REST` client.
 
 #### [MG Websocket](MG-Websocket)
 
