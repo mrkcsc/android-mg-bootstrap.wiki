@@ -24,6 +24,7 @@ class App extends Application {
 ```java
 // You can back primitive class wrappers.
 MGPreference<String> pref = MGPreference.create("KEY");
+MGPreference<String> pref = MGPreference.create("KEY", "defaultValue");
 
 // You can back classes that use generics.
 MGPreference<Map<String, List<String>>> pref = MGPreference.create("KEY");
