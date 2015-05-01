@@ -35,9 +35,9 @@ MGBackgrounded.get().subscribe(backgrounded -> {
 
 *Generally you might want to use back-grounded state to determine things like:*
 
-* How to handle GCM notifications
-* Shutting down long living connections.
-* Pausing audio.
+* *How to handle GCM notifications*
+* *Shutting down long living connections.*
+* *Pausing audio.*
 
 #### Caveats
 
