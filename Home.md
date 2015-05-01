@@ -4,7 +4,7 @@ A lightweight set of animation utility classes to perform commonly needed androi
 
 #### [MG Backgrounded](MG-Backgrounded)
 
-A simple utility class that allows you to track when your android application has entered the background (this is not yet supported officially).  Exposes a back grounded `RxJava` stream and a blocking call.
+A simple utility class that allows you to track when your Android application has entered/exited the background.
 
 #### [MG Delay](MG-Delay)
 
