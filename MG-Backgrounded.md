@@ -17,7 +17,7 @@ class App extends Application {
 
 #### Usage
 
-*Once initialized you can query for back-grounded state in a blocking or non-blocking fashion: *
+*Once initialized you can query for back-grounded state in a blocking or non-blocking fashion:*
 
 ```java
 
