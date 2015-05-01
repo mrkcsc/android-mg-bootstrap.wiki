@@ -33,7 +33,7 @@ MGBackgrounded.get().subscribe(backgrounded -> {
 
 #### Intended Usage
 
-Generally you might want to use back-grounded state to determine things like:
+*Generally you might want to use back-grounded state to determine things like:*
 
 * How to handle GCM notifications
 * Shutting down long living connections.
