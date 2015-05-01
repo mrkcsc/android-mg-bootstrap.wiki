@@ -41,4 +41,4 @@ MGBackgrounded.get().subscribe(backgrounded -> {
 
 #### Caveats
 
-*An Android application is considered in the background if an activity calls ```onPause``` and another activity of that application does not get resumed shortly after (threshold is set to one second).  Similarly an activity is not considered to be in the foreground until the onResume event of an activity is called.*
+*An Android application is considered in the background if an Activity calls ```onPause``` and another activity of that Application does not get resumed shortly after (threshold is set to one second).  Similarly an Activity is not considered to be in the foreground until the ```onResume``` event of an activity is called.*
